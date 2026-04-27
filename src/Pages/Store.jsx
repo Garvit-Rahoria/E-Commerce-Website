@@ -1,5 +1,5 @@
 import axios from "axios";
-import ProductCard from "../components/ProductCard";
+import ProductCard from "../Components/ProductCard";
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import ProductSkeleton from "../AllSkeletons/ProductSkeleton";
